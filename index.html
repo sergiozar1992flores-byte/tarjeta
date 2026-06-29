@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi cumple - K-Drama Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="page">
+        <section class="hero-card">
+            <div class="hero-badge">20 AÑOS</div>
+            <h1>¡Cumpleaños de Genesis!</h1>
+            <p class="subtitle">🌸 Una noche especial al estilo K-Drama. Te invitamos a celebrar con música, risas y buena vibra. ✨</p>
+            <div class="event-info">
+                <p>🗓️ <strong>Jueves, 27 de agosto de 2026</strong></p>
+                <p>📍 <strong>Casa de habitación</strong> - Los semáforos de La Rolter 4 1/2 al norte</p>
+            </div>
+        </section>
+
+        <section class="countdown-card">
+            <p class="countdown-label">Cuenta regresiva</p>
+            <div class="c-container">
+                <div class="c-item">
+                    <div id="dias" class="c-number">08</div>
+                    <div class="c-text">DÍAS</div>
+                </div>
+                <div class="c-item">
+                    <div id="horas" class="c-number">08</div>
+                    <div class="c-text">HORAS</div>
+                </div>
+                <div class="c-item">
+                    <div id="minutos" class="c-number">08</div>
+                    <div class="c-text">MINUTOS</div>
+                </div>
+                <div class="c-item">
+                    <div id="segundos" class="c-number">08</div>
+                    <div class="c-text">SEGUNDOS</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="confirm-card">
+            <p class="invite-text"><strong>¿Vienes a celebrar?</strong></p>
+            <button class="button" id="openConfirm">
+                💌 Confirmar asistencia
+                <span>Dress code: Casual Chic</span>
+            </button>
+
+            <div id="confirmModal" class="modal" aria-hidden="true">
+                <div class="modal-backdrop" id="modalBackdrop"></div>
+                <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+                    <button class="modal-close" id="closeModal" aria-label="Cerrar">×</button>
+                    <h2 id="modalTitle">Confirmar asistencia</h2>
+                    <p class="subtitle">Envía tu respuesta por WhatsApp al anfitrión.</p>
+                    <form id="confirmForm" class="confirm-form">
+                        <input id="name" name="name" type="text" placeholder="Tu nombre" required>
+                        <div class="radio-group" aria-label="Asistirás?">
+                            <label><input type="radio" name="attend" value="yes" checked> Sí</label>
+                            <label><input type="radio" name="attend" value="no"> No</label>
+                        </div>
+                        <input id="guests" name="guests" type="number" min="0" placeholder="Número de acompañantes (opcional)">
+                        <button type="submit" class="button">Enviar por WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+            <p class="note">Confirma antes del 20/08/2026. 🌙</p>
+        </section>
+    </main>
+
+    <footer>¿Quieres una web para tu evento? <a href="https://wa.me/50589105027" target="_blank" rel="noopener noreferrer">¡Click aquí!</a></footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

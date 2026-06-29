@@ -1,0 +1,101 @@
+:root {
+    --bg-color: #fdf6f9;
+    --card-bg: rgba(255, 255, 255, 0.75);
+    --text-color: #5d4037;
+    --accent-pink: #f48fb1;
+    --accent-purple: #ce93d8;
+    font-family: 'Poppins', sans-serif;
+    color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; /* Apila las tarjetas y el footer verticalmente */
+    justify-content: center; /* Centra el grupo verticalmente */
+    align-items: center;    /* Centra el grupo horizontalmente */
+    padding: 2rem;
+    
+    background-image: 
+        radial-gradient(circle at 50% 50%, rgba(253, 246, 249, 0.15) 30%, rgba(253, 246, 249, 0.95) 90%), 
+        url('image_e8b1b7.png');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+
+/* Contenedor principal de tarjetas */
+.page { 
+    width: min(800px, 100%); 
+    display: grid; 
+    gap: 1.5rem; 
+    margin-bottom: 2rem; /* Espacio entre tarjetas y footer */
+}
+
+/* Footer centrado */
+.footer {
+    text-align: center;
+    margin-top: auto; /* Empuja el footer hacia abajo */
+    padding: 1rem;
+    width: 100%;
+}
+
+.hero-card, .countdown-card, .confirm-card {
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    backdrop-filter: blur(12px);
+    padding: 2.5rem;
+    text-align: center;
+}
+
+.hero-badge {
+    display: inline-flex;
+    padding: 0.5rem 1.5rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--accent-pink), var(--accent-purple));
+    color: white;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+h1 { font-family: 'Dancing Script', cursive; color: #880e4f; font-size: 3rem; margin: 0; }
+
+.subtitle, .note { color: #795548; margin-top: 1rem; }
+
+.c-container { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1rem; }
+
+.c-item { padding: 1rem; border-radius: 20px; background: rgba(255,255,255,0.6); border: 1px solid rgba(255, 255, 255, 0.8); }
+
+.c-number { font-size: 2rem; font-weight: 800; color: #ec407a; }
+
+.button {
+    display: inline-flex; flex-direction: column; align-items: center; padding: 1rem 2rem;
+    border-radius: 999px; background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+    border: 1px solid var(--accent-pink); color: var(--text-color);
+    font-weight: 600; text-decoration: none; cursor: pointer; transition: 0.3s;
+}
+
+.button:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(244, 143, 177, 0.4); }
+
+/* Modal */
+.modal { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; z-index: 2000; }
+.modal.open { display: flex; }
+.modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,0.3); }
+.modal-content { position: relative; background: white; border-radius: 30px; padding: 2rem; width: min(400px, 90%); }
+.modal-close { position: absolute; top: 1rem; right: 1rem; border: none; background: none; cursor: pointer; font-size: 1.5rem; }
+.confirm-form { display: flex; flex-direction: column; gap: 1rem; }
+.confirm-form input { padding: 0.8rem; border-radius: 10px; border: 1px solid #ddd; }
+.radio-group { display: flex; gap: 1rem; justify-content: center; }
+
+@media (max-width: 540px) { .c-container { grid-template-columns: repeat(2, 1fr); } }
